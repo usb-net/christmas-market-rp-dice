@@ -3,8 +3,8 @@
 クリスマスマーケット・デートRP用の抽選ツールです。
 
 - `index.html` — 入口ページ
-- `yokohama-pl.html` — 横浜赤レンガ倉庫2026 PL版
-- `azabudai-pl.html` — 麻布台ヒルズ2026 PL版
+- `yokohama-pl.html` — 横浜赤レンガ倉庫2026
+- `azabudai-pl.html` — 麻布台ヒルズ2026
 - `comparison.md` — 横浜と麻布台の比較メモ
 
 情報は2026年12月6日に公式サイト等で確認しました。価格や内容は変更される場合があります。

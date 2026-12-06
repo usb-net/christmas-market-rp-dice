@@ -76,7 +76,7 @@
 
 - 横浜版：/home/hatch/workspace/your_files/christmas-market-rp-dice/クリスマスマーケット_ダイス_横浜2026_KP版.html ほか
 - 麻布台版：/home/hatch/workspace/your_files/christmas-market-rp-dice/クリスマスマーケット_ダイス_麻布台2026_KP版.html ほか
-- どちらもKP版とPL版があり、PL版にはKP用のメモを含めていない。お遊びチョイスは両版のKP版・PL版のどちらにも入っている。
+- このページのツールにはKP用のメモを含めていない。お遊びチョイスと福引は、どちらの会場版にも入っている。
 
 ## 判断に迷ったら
 
