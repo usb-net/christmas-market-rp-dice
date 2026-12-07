@@ -328,7 +328,7 @@ if(!pool.length){notify('この場面の候補がありません');return;}
 const e=draw(pool,'scene:'+k,x=>x.x);updateSceneRemain();
 let note='';
 if(e.ty==='創作')note='\n※この出来事はRP用の創作です。実際の会場で開催・実施されるものではありません。';
-else if(e.ty==='アレンジ')note='\n※店舗・場所は実在しますが、この出来事はRP用の演出です。';
+
 const copyText=''+e.x+'\n区分：'+badgeText(e.ty)+note+refLine(e);
 const elines=['候補 '+pool.length+' 件から抽選'];
 showResult({kicker:'出来事 / '+k,main:e.x,ty:e.ty,lines:elines,url:e.u,ul:e.ul,copyText,shortText:'🎲出来事（'+k+'）：'+e.x,aiImg:SCENE_IMG[k],reroll:rollEvent,buyLabel:'体験した',onBuy:()=>addPurchase('立ち寄り',e.x)});
