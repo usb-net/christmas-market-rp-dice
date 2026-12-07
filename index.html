@@ -276,7 +276,7 @@ function toggleFav(name){const i=state.favs.indexOf(name);if(i>=0)state.favs.spl
 function updateFavCount(){const e=$('fav-count');if(e)e.textContent='お気に入り '+state.favs.length+' 件';}
 function renderLog(){
 const list=$('log-list');list.replaceChildren();$('log-empty').hidden=state.log.length>0;
-const rm=$('recent-mini');if(rm){rm.replaceChildren();if(state.log.length){const h=document.createElement('div');h.className='hint';h.textContent='直近の結果（タップでコピー）';rm.append(h);for(const it of state.log.slice(0,3)){const b=document.createElement('button');b.type='button';b.className='chipbtn';b.style.margin='2px 4px 2px 0';b.textContent=it.kind+'：'+it.text.split('\n')[0].slice(0,24);b.addEventListener('click',()=>copy(it.text));rm.append(b);}}}
+const rm=$('recent-mini');if(rm){rm.replaceChildren();if(state.log.length){const h=document.createElement('div');h.className='hint';h.textContent='直近の結果（タップでコピー）';rm.append(h);for(const it of state.log.slice(0,3)){const b=document.createElement('button');b.type='button';b.className='chipbtn';b.style.margin='2px 4px 2px 0';const t1=it.text.split('\n')[0];b.textContent=it.kind+'：'+t1.slice(0,24)+(t1.length>24?'…':'');b.addEventListener('click',()=>copy(it.text));rm.append(b);}}}
 for(const item of state.log){
 const li=document.createElement('li'),head=document.createElement('div'),a=document.createElement('span'),b=document.createElement('span'),txt=document.createElement('div'),actions=document.createElement('div'),btn=document.createElement('button');
 head.className='entry-head';a.className='entry-kind';a.textContent=item.kind;b.className='entry-time';b.textContent=time(item.at);head.append(a,b);
