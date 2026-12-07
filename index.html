@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#5b2333"><title>クリスマスマーケット｜ダイス（横浜2026）</title>
 <style>
-:root{--ink:#172b32;--sub:#64757a;--paper:#faf8f3;--line:#dfe5e3;--teal:#22545b;--red:#9b3f42;--gold:#ac8549;--shadow:0 12px 36px rgba(14,42,47,.08)}
+:root{--ink:#172b32;--sub:#64757a;--paper:#0a0e1a;--line:#dfe5e3;--teal:#22545b;--red:#9b3f42;--gold:#ac8549;--shadow:0 12px 36px rgba(14,42,47,.08)}
 *{box-sizing:border-box}html{background:var(--paper)}body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"Yu Gothic","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;line-height:1.65}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}:focus-visible{outline:3px solid #b18c48;outline-offset:3px}
 header{background:radial-gradient(circle at 12% 22%,rgba(255,255,255,.35) 0 1.5px,transparent 2px),radial-gradient(circle at 78% 16%,rgba(255,255,255,.3) 0 1.5px,transparent 2px),radial-gradient(circle at 55% 38%,rgba(255,255,255,.25) 0 1px,transparent 1.6px),linear-gradient(160deg,#101d33 0%,#3d2138 52%,#7a2b22 100%);color:#f7f6ed;padding:20px max(20px,calc((100vw - 1060px)/2)) 28px;border-bottom:4px solid #d9a441}h1{font-size:clamp(24px,4vw,36px);font-family:Georgia,"Yu Mincho",serif;font-weight:500;letter-spacing:.035em;margin:0}header p{margin:6px 0 0;color:#f0ddc4;font-size:13px}
 .tab[aria-selected="true"]{background:#a63a2e}.primary{border-color:#a63a2e;background:#a63a2e}.primary:hover{background:#8a2f24}.result{border-color:#e3c98a;box-shadow:0 0 0 1px #f3e5c3 inset}
@@ -42,7 +42,7 @@ details.fold>summary{cursor:pointer;font-weight:800;font-size:16px;padding:2px 0
 .facts{margin:10px 0 0;padding-left:19px;font-size:13px}.facts li{margin:5px 0}
 .wideimg{max-width:100%;border-radius:9px;display:block;margin-bottom:12px}
 .cat-tools{display:grid;gap:10px}.source-shelf{display:grid;gap:9px;margin-top:12px}.source-row{padding:11px 13px;border:1px solid #dde7e3;border-radius:9px;background:#fafcfb}.source-row.out{opacity:.55}.source-row strong{display:block;font-size:13px}.source-row small{display:block;font-size:11px;color:#65787b;margin:2px 0 4px}.source-row a{font-size:12px;color:#245c61}.source-category{font-size:12px;font-weight:800;margin:14px 0 3px;color:#7d4f50}.chip{display:inline-block;font-size:10px;font-weight:700;color:#31605c;background:#e6efeb;border-radius:50px;padding:2px 8px;margin-right:5px}.chip.outc{color:#8a4a4d;background:#f6e3e3}
-.footnote{font-size:12px;color:#6f7e7f;margin-top:24px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#152f36;color:#fff;padding:11px 20px;border-radius:30px;box-shadow:0 9px 22px #142c3344;font-size:13px;z-index:10;max-width:calc(100vw - 30px)}.toast[hidden]{display:none}
+.footnote{font-size:12px;color:#9fb0c3;margin-top:24px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#152f36;color:#fff;padding:11px 20px;border-radius:30px;box-shadow:0 9px 22px #142c3344;font-size:13px;z-index:10;max-width:calc(100vw - 30px)}.toast[hidden]{display:none}
 .checkline{display:flex;gap:8px;align-items:center;font-size:13px;margin-top:12px}.checkline input{width:18px;height:18px}
 @media(max-width:780px){.columns{grid-template-columns:1fr}.shell{padding:18px 14px 45px}header{padding:18px 16px}.card-body{padding:16px}.card-head{padding:16px 16px 0}.tab{font-size:12px;padding:9px 10px}.actions>.primary{flex:1 1 100%}.log-list{max-height:340px}.form-grid2{grid-template-columns:1fr}}@media(max-width:410px){.form-grid{grid-template-columns:1fr 1fr}.form-grid .field:last-child{grid-column:1/-1}.actions>.primary{flex:1}}
 .hero{position:relative;margin:14px 0 4px}.hero-img{width:100%;height:380px;object-fit:cover;display:block}.hero-overlay{position:absolute;left:0;right:0;bottom:0;padding:26px 22px 18px;background:linear-gradient(transparent,rgba(10,18,38,.78));color:#fff}.hero-overlay h1{margin:0;font-size:clamp(22px,4vw,34px)}.hero-overlay p{margin:6px 0 10px;font-size:13px;color:#f3e9d2}.hero-cap{position:absolute;top:10px;right:12px;background:rgba(10,18,38,.55);color:#fff;font-size:11px;padding:3px 8px}
@@ -54,6 +54,7 @@ details.fold>summary{cursor:pointer;font-weight:800;font-size:16px;padding:2px 0
 .gallery figcaption{font-size:.78rem;color:var(--muted);margin-top:4px}
 @media(max-width:640px){.gallery{grid-template-columns:1fr}.gallery img{height:170px}.hero-img{height:210px}.scenegrid{grid-template-columns:repeat(2,1fr)}.rimg{height:150px}}
 :not(button):not(.bulb){border-radius:0!important}button{border-radius:8px}.chipbtn,.favbtn{border-radius:999px}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:3;opacity:.85}.shell{position:relative;z-index:1}
 </style>
 </head>
 <body>
@@ -410,4 +411,4 @@ $('import-state').addEventListener('click',()=>{const s=window.prompt('引き継
 
 refresh();renderLog();renderPurchases();
 })();
-</script></body></html>
+</script><script>(function(){if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;var c=document.createElement('canvas');c.id='snow';c.setAttribute('aria-hidden','true');document.body.appendChild(c);var x=c.getContext('2d');if(!x)return;var W,H,F=[];function rs(){W=c.width=window.innerWidth;H=c.height=window.innerHeight}rs();window.addEventListener('resize',rs);for(var i=0;i<160;i++)F.push({x:Math.random()*window.innerWidth,y:Math.random()*window.innerHeight,r:.5+Math.random()*1.4,s:.25+Math.random()*.6,p:Math.random()*6.28,a:.35+Math.random()*.55});(function loop(t){x.clearRect(0,0,W,H);F.forEach(function(f){f.y+=f.s;f.x+=Math.sin(t/1400+f.p)*.35;if(f.y>H+3){f.y=-3;f.x=Math.random()*W}if(f.x>W+3)f.x=-3;if(f.x<-3)f.x=W+3;x.globalAlpha=f.a;x.fillStyle='#ffffff';x.beginPath();x.arc(f.x,f.y,f.r,0,6.29);x.fill()});x.globalAlpha=1;requestAnimationFrame(loop)})(0)})();</script></body></html>
