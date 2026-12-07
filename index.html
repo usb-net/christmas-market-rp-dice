@@ -148,8 +148,8 @@ if(!pool.length)return null;
 if(pool.length===1)return pool[rand(pool.length)];
 const keys=pool.map(keyFn);
 let bag=(state.bags[bagKey]||[]).filter(k=>keys.includes(k));
-if(!bag.length)bag=shuffle(keys);
-const k=bag.pop();state.bags[bagKey]=bag;persist();
+if(!bag.length){bag=shuffle(keys);const last=(state.last||{})[bagKey];if(last&&bag.length>1&&bag[bag.length-1]===last){bag[bag.length-1]=bag[0];bag[0]=last;}}
+const k=bag.pop();state.bags[bagKey]=bag;state.last=state.last||{};state.last[bagKey]=k;persist();
 return pool.find(p=>keyFn(p)===k);
 }
 function bagRemain(pool,bagKey,keyFn){const keys=pool.map(keyFn);const bag=(state.bags[bagKey]||[]).filter(k=>keys.includes(k));return bag.length?bag.length:keys.length}
@@ -262,7 +262,7 @@ const arr=$('choices').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
 if(arr.length<2){notify('選択肢を2件以上入力してください');return;}
 if(arr.length>500){notify('選択肢は500件までです');return;}
 const title=$('choice-title').value.trim();
-const pick=arr[rand(arr.length)];
+const pick=draw(arr,'choice:'+arr.join('|'),x=>x);
 const it=findItem(pick);const isTopic=TOPICS.includes(pick);
 let copyText=''+pick;
 let ty=null,url=null,ul=null,lines=[title?'お題：'+title:'候補 '+arr.length+' 件から抽選'];
