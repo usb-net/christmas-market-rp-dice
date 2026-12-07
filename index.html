@@ -166,7 +166,7 @@ $('result-main').textContent=o.main;
 $('result-detail').textContent=(o.lines||[]).filter(Boolean).join('\n');
 const ih=$('result-img');ih.replaceChildren();if(o.img){const im=document.createElement('img');im.className='rimg';im.style.maxHeight='160px';im.src=o.img;im.alt='参照画像（公式サイト掲載）';im.loading='lazy';im.onerror=()=>im.remove();ih.append(im);const cap=document.createElement('div');cap.className='hint';cap.textContent='画像は公式サイト掲載のものです。商品写真の詳細は参照先で確認してください。';ih.append(cap);}
 const sh=$('result-source');sh.replaceChildren();
-if(o.url){const a=document.createElement('a');a.href=o.url;a.target='_blank';a.rel='noopener noreferrer';a.className='source-link';a.textContent=o.ul||'参照先を開く';sh.append(a);}
+if(o.url&&o.ty==='実在'){const a=document.createElement('a');a.href=o.url;a.target='_blank';a.rel='noopener noreferrer';a.className='source-link';a.textContent=o.ul||'参照先を開く';sh.append(a);}
 $('result').hidden=false;
 $('copy-result').onclick=()=>copy(o.shortText||o.main);
 if(o.reroll)lastRollFn=o.reroll;
